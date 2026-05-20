@@ -1,0 +1,858 @@
+{
+  "info": {
+    "_postman_id": "6ce3d706-fbec-44e7-a11d-3242658138b9",
+    "name": "Fees",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "19215639"
+  },
+  "item": [
+    {
+      "name": "CustomerLogin",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"username\": \"phalguni@mailinator.com\",\r\n    \"password\": \"Test@123456\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/rest/V1/integration/customer/token",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "rest",
+            "V1",
+            "integration",
+            "customer",
+            "token"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "CustomerLogin",
+          "originalRequest": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"username\": \"phalguni@mailinator.com\",\r\n    \"password\": \"Test@123456\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/rest/V1/integration/customer/token",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "rest",
+                "V1",
+                "integration",
+                "customer",
+                "token"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "",
+          "header": [
+            {
+              "key": "Date",
+              "value": "Wed, 20 May 2026 04:47:19 GMT"
+            },
+            {
+              "key": "Server",
+              "value": "Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.1.25"
+            },
+            {
+              "key": "X-Powered-By",
+              "value": "PHP/8.1.25"
+            },
+            {
+              "key": "Expires",
+              "value": "Thu, 19 Nov 1981 08:52:00 GMT"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-store"
+            },
+            {
+              "key": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "key": "Set-Cookie",
+              "value": "PHPSESSID=5oev0s765qdv735k4hqrl3hdu2; expires=Wed, 20-May-2026 05:47:20 GMT; Max-Age=3600; path=/; domain=dcom.local; SameSite=Lax"
+            },
+            {
+              "key": "Set-Cookie",
+              "value": "persistent_shopping_cart=deleted; expires=Thu, 01-Jan-1970 00:00:01 GMT; Max-Age=0; path=/; HttpOnly; SameSite=Lax"
+            },
+            {
+              "key": "Set-Cookie",
+              "value": "form_key=deleted; expires=Thu, 01-Jan-1970 00:00:01 GMT; Max-Age=0; path=/; domain=dcom.local; SameSite=Lax"
+            },
+            {
+              "key": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "key": "X-UA-Compatible",
+              "value": "IE=edge"
+            },
+            {
+              "key": "Content-Length",
+              "value": "153"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5, max=100"
+            },
+            {
+              "key": "Connection",
+              "value": "Keep-Alive"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            }
+          ],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": "\"eyJraWQiOiIxIiwiYWxnIjoiSFMyNTYifQ.eyJ1aWQiOjEsInV0eXBpZCI6MywiaWF0IjoxNzc5MjUyNDQyLCJleHAiOjE3NzkyNTYwNDJ9.P5RCugEv3phQ6D70ZLFhbV6huFs8Nh1VCE6mTxuYRuM\""
+        }
+      ]
+    },
+    {
+      "name": "CartTotal",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true,
+        "disabledSystemHeaders": {}
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{customer_token}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/rest/V1/carts/mine/totals",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "rest",
+            "V1",
+            "carts",
+            "mine",
+            "totals"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "CartTotal",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{customer_token}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/rest/V1/carts/mine/totals",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "rest",
+                "V1",
+                "carts",
+                "mine",
+                "totals"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Wed, 20 May 2026 09:40:20 GMT"
+            },
+            {
+              "key": "Server",
+              "value": "Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.1.25"
+            },
+            {
+              "key": "Vary",
+              "value": "Authorization"
+            },
+            {
+              "key": "X-Powered-By",
+              "value": "PHP/8.1.25"
+            },
+            {
+              "key": "Expires",
+              "value": "Thu, 19 Nov 1981 08:52:00 GMT"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-store"
+            },
+            {
+              "key": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "key": "Set-Cookie",
+              "value": "PHPSESSID=8j0nof98huv16dccheivr6dtra; expires=Wed, 20-May-2026 10:40:42 GMT; Max-Age=3600; path=/; domain=dcom.local; SameSite=Lax"
+            },
+            {
+              "key": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "key": "X-UA-Compatible",
+              "value": "IE=edge"
+            },
+            {
+              "key": "Content-Length",
+              "value": "1332"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5, max=100"
+            },
+            {
+              "key": "Connection",
+              "value": "Keep-Alive"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"grand_total\": 20000,\n    \"base_grand_total\": 20000,\n    \"subtotal\": 20000,\n    \"base_subtotal\": 20000,\n    \"discount_amount\": 0,\n    \"base_discount_amount\": 0,\n    \"subtotal_with_discount\": 20000,\n    \"base_subtotal_with_discount\": 20000,\n    \"shipping_amount\": 0,\n    \"base_shipping_amount\": 0,\n    \"shipping_discount_amount\": 0,\n    \"base_shipping_discount_amount\": 0,\n    \"tax_amount\": 0,\n    \"base_tax_amount\": 0,\n    \"weee_tax_applied_amount\": null,\n    \"shipping_tax_amount\": 0,\n    \"base_shipping_tax_amount\": 0,\n    \"subtotal_incl_tax\": 20000,\n    \"shipping_incl_tax\": 0,\n    \"base_shipping_incl_tax\": 0,\n    \"base_currency_code\": \"INR\",\n    \"quote_currency_code\": \"INR\",\n    \"items_qty\": 1,\n    \"items\": [\n        {\n            \"item_id\": 2,\n            \"price\": 20000,\n            \"base_price\": 20000,\n            \"qty\": 1,\n            \"row_total\": 20000,\n            \"base_row_total\": 20000,\n            \"row_total_with_discount\": 0,\n            \"tax_amount\": 0,\n            \"base_tax_amount\": 0,\n            \"tax_percent\": 0,\n            \"discount_amount\": 0,\n            \"base_discount_amount\": 0,\n            \"discount_percent\": 0,\n            \"price_incl_tax\": 20000,\n            \"base_price_incl_tax\": 20000,\n            \"row_total_incl_tax\": 20000,\n            \"base_row_total_incl_tax\": 20000,\n            \"options\": \"[]\",\n            \"weee_tax_applied_amount\": null,\n            \"weee_tax_applied\": null,\n            \"name\": \"Premium Wireless Earbuds\"\n        }\n    ],\n    \"total_segments\": [\n        {\n            \"code\": \"subtotal\",\n            \"title\": \"Subtotal\",\n            \"value\": 20000\n        },\n        {\n            \"code\": \"shipping\",\n            \"title\": \"Shipping & Handling\",\n            \"value\": 0\n        },\n        {\n            \"code\": \"tax\",\n            \"title\": \"Tax\",\n            \"value\": 0,\n            \"extension_attributes\": {\n                \"tax_grandtotal_details\": []\n            }\n        },\n        {\n            \"code\": \"grand_total\",\n            \"title\": \"Grand Total\",\n            \"value\": 20000,\n            \"area\": \"footer\"\n        }\n    ]\n}"
+        },
+        {
+          "name": "CartTotal",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{customer_token}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/rest/V1/carts/mine/totals",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "rest",
+                "V1",
+                "carts",
+                "mine",
+                "totals"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Wed, 20 May 2026 13:43:07 GMT"
+            },
+            {
+              "key": "Server",
+              "value": "Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.1.25"
+            },
+            {
+              "key": "Vary",
+              "value": "Authorization"
+            },
+            {
+              "key": "X-Powered-By",
+              "value": "PHP/8.1.25"
+            },
+            {
+              "key": "Expires",
+              "value": "Thu, 19 Nov 1981 08:52:00 GMT"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-store, no-cache, must-revalidate"
+            },
+            {
+              "key": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "key": "Set-Cookie",
+              "value": "PHPSESSID=9v0jlrmbn2khfrb95824h7tmka; expires=Wed, 20-May-2026 14:43:11 GMT; Max-Age=3600; path=/; domain=dcom.local; SameSite=Lax"
+            },
+            {
+              "key": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "key": "X-UA-Compatible",
+              "value": "IE=edge"
+            },
+            {
+              "key": "Content-Length",
+              "value": "1359"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5, max=100"
+            },
+            {
+              "key": "Connection",
+              "value": "Keep-Alive"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"grand_total\": 21405,\n    \"base_grand_total\": 21405,\n    \"subtotal\": 20000,\n    \"base_subtotal\": 20000,\n    \"discount_amount\": 0,\n    \"base_discount_amount\": 0,\n    \"subtotal_with_discount\": 20000,\n    \"base_subtotal_with_discount\": 20000,\n    \"shipping_amount\": 5,\n    \"base_shipping_amount\": 5,\n    \"shipping_discount_amount\": 0,\n    \"base_shipping_discount_amount\": 0,\n    \"tax_amount\": 0,\n    \"base_tax_amount\": 0,\n    \"weee_tax_applied_amount\": null,\n    \"shipping_tax_amount\": 0,\n    \"base_shipping_tax_amount\": 0,\n    \"subtotal_incl_tax\": 20000,\n    \"shipping_incl_tax\": 5,\n    \"base_shipping_incl_tax\": 5,\n    \"base_currency_code\": \"INR\",\n    \"quote_currency_code\": \"INR\",\n    \"items_qty\": 1,\n    \"items\": [\n        {\n            \"item_id\": 2,\n            \"price\": 20000,\n            \"base_price\": 20000,\n            \"qty\": 1,\n            \"row_total\": 20000,\n            \"base_row_total\": 20000,\n            \"row_total_with_discount\": 0,\n            \"tax_amount\": 0,\n            \"base_tax_amount\": 0,\n            \"tax_percent\": 0,\n            \"discount_amount\": 0,\n            \"base_discount_amount\": 0,\n            \"discount_percent\": 0,\n            \"price_incl_tax\": 20000,\n            \"base_price_incl_tax\": 20000,\n            \"row_total_incl_tax\": 20000,\n            \"base_row_total_incl_tax\": 20000,\n            \"options\": \"[]\",\n            \"weee_tax_applied_amount\": null,\n            \"weee_tax_applied\": null,\n            \"name\": \"Premium Wireless Earbuds\"\n        }\n    ],\n    \"total_segments\": [\n        {\n            \"code\": \"subtotal\",\n            \"title\": \"Subtotal\",\n            \"value\": 20000\n        },\n        {\n            \"code\": \"shipping\",\n            \"title\": \"Shipping & Handling (Flat Rate - Fixed)\",\n            \"value\": 5\n        },\n        {\n            \"code\": \"tax\",\n            \"title\": \"Tax\",\n            \"value\": 0\n        },\n        {\n            \"code\": \"grand_total\",\n            \"title\": \"Grand Total\",\n            \"value\": 21405,\n            \"area\": \"footer\"\n        },\n        {\n            \"code\": \"handling_fee\",\n            \"title\": \"Handling Fee\",\n            \"value\": 1400\n        }\n    ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "PaymentInfo",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true,
+        "disabledSystemHeaders": {}
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{customer_token}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/rest/V1/carts/mine/payment-information",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "rest",
+            "V1",
+            "carts",
+            "mine",
+            "payment-information"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "PaymentInfo",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{customer_token}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/rest/V1/carts/mine/payment-information",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "rest",
+                "V1",
+                "carts",
+                "mine",
+                "payment-information"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Wed, 20 May 2026 09:42:02 GMT"
+            },
+            {
+              "key": "Server",
+              "value": "Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.1.25"
+            },
+            {
+              "key": "Vary",
+              "value": "Authorization"
+            },
+            {
+              "key": "X-Powered-By",
+              "value": "PHP/8.1.25"
+            },
+            {
+              "key": "Expires",
+              "value": "Thu, 19 Nov 1981 08:52:00 GMT"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-store"
+            },
+            {
+              "key": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "key": "Set-Cookie",
+              "value": "PHPSESSID=8j0nof98huv16dccheivr6dtra; expires=Wed, 20-May-2026 10:42:04 GMT; Max-Age=3600; path=/; domain=dcom.local; SameSite=Lax"
+            },
+            {
+              "key": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "key": "X-UA-Compatible",
+              "value": "IE=edge"
+            },
+            {
+              "key": "Content-Length",
+              "value": "1413"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5, max=100"
+            },
+            {
+              "key": "Connection",
+              "value": "Keep-Alive"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"payment_methods\": [\n        {\n            \"code\": \"checkmo\",\n            \"title\": \"Check / Money order\"\n        }\n    ],\n    \"totals\": {\n        \"grand_total\": 20000,\n        \"base_grand_total\": 20000,\n        \"subtotal\": 20000,\n        \"base_subtotal\": 20000,\n        \"discount_amount\": 0,\n        \"base_discount_amount\": 0,\n        \"subtotal_with_discount\": 20000,\n        \"base_subtotal_with_discount\": 20000,\n        \"shipping_amount\": 0,\n        \"base_shipping_amount\": 0,\n        \"shipping_discount_amount\": 0,\n        \"base_shipping_discount_amount\": 0,\n        \"tax_amount\": 0,\n        \"base_tax_amount\": 0,\n        \"weee_tax_applied_amount\": null,\n        \"shipping_tax_amount\": 0,\n        \"base_shipping_tax_amount\": 0,\n        \"subtotal_incl_tax\": 20000,\n        \"shipping_incl_tax\": 0,\n        \"base_shipping_incl_tax\": 0,\n        \"base_currency_code\": \"INR\",\n        \"quote_currency_code\": \"INR\",\n        \"items_qty\": 1,\n        \"items\": [\n            {\n                \"item_id\": 2,\n                \"price\": 20000,\n                \"base_price\": 20000,\n                \"qty\": 1,\n                \"row_total\": 20000,\n                \"base_row_total\": 20000,\n                \"row_total_with_discount\": 0,\n                \"tax_amount\": 0,\n                \"base_tax_amount\": 0,\n                \"tax_percent\": 0,\n                \"discount_amount\": 0,\n                \"base_discount_amount\": 0,\n                \"discount_percent\": 0,\n                \"price_incl_tax\": 20000,\n                \"base_price_incl_tax\": 20000,\n                \"row_total_incl_tax\": 20000,\n                \"base_row_total_incl_tax\": 20000,\n                \"options\": \"[]\",\n                \"weee_tax_applied_amount\": null,\n                \"weee_tax_applied\": null,\n                \"name\": \"Premium Wireless Earbuds\"\n            }\n        ],\n        \"total_segments\": [\n            {\n                \"code\": \"subtotal\",\n                \"title\": \"Subtotal\",\n                \"value\": 20000\n            },\n            {\n                \"code\": \"shipping\",\n                \"title\": \"Shipping & Handling\",\n                \"value\": 0\n            },\n            {\n                \"code\": \"tax\",\n                \"title\": \"Tax\",\n                \"value\": 0,\n                \"extension_attributes\": {\n                    \"tax_grandtotal_details\": []\n                }\n            },\n            {\n                \"code\": \"grand_total\",\n                \"title\": \"Grand Total\",\n                \"value\": 20000,\n                \"area\": \"footer\"\n            }\n        ]\n    }\n}"
+        },
+        {
+          "name": "PaymentInfo",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{customer_token}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/rest/V1/carts/mine/payment-information",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "rest",
+                "V1",
+                "carts",
+                "mine",
+                "payment-information"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Wed, 20 May 2026 13:43:34 GMT"
+            },
+            {
+              "key": "Server",
+              "value": "Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.1.25"
+            },
+            {
+              "key": "Vary",
+              "value": "Authorization"
+            },
+            {
+              "key": "X-Powered-By",
+              "value": "PHP/8.1.25"
+            },
+            {
+              "key": "Expires",
+              "value": "Thu, 19 Nov 1981 08:52:00 GMT"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-store, no-cache, must-revalidate"
+            },
+            {
+              "key": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "key": "Set-Cookie",
+              "value": "PHPSESSID=9v0jlrmbn2khfrb95824h7tmka; expires=Wed, 20-May-2026 14:43:37 GMT; Max-Age=3600; path=/; domain=dcom.local; SameSite=Lax"
+            },
+            {
+              "key": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "key": "X-UA-Compatible",
+              "value": "IE=edge"
+            },
+            {
+              "key": "Content-Length",
+              "value": "1440"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5, max=100"
+            },
+            {
+              "key": "Connection",
+              "value": "Keep-Alive"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"payment_methods\": [\n        {\n            \"code\": \"checkmo\",\n            \"title\": \"Check / Money order\"\n        }\n    ],\n    \"totals\": {\n        \"grand_total\": 21405,\n        \"base_grand_total\": 21405,\n        \"subtotal\": 20000,\n        \"base_subtotal\": 20000,\n        \"discount_amount\": 0,\n        \"base_discount_amount\": 0,\n        \"subtotal_with_discount\": 20000,\n        \"base_subtotal_with_discount\": 20000,\n        \"shipping_amount\": 5,\n        \"base_shipping_amount\": 5,\n        \"shipping_discount_amount\": 0,\n        \"base_shipping_discount_amount\": 0,\n        \"tax_amount\": 0,\n        \"base_tax_amount\": 0,\n        \"weee_tax_applied_amount\": null,\n        \"shipping_tax_amount\": 0,\n        \"base_shipping_tax_amount\": 0,\n        \"subtotal_incl_tax\": 20000,\n        \"shipping_incl_tax\": 5,\n        \"base_shipping_incl_tax\": 5,\n        \"base_currency_code\": \"INR\",\n        \"quote_currency_code\": \"INR\",\n        \"items_qty\": 1,\n        \"items\": [\n            {\n                \"item_id\": 2,\n                \"price\": 20000,\n                \"base_price\": 20000,\n                \"qty\": 1,\n                \"row_total\": 20000,\n                \"base_row_total\": 20000,\n                \"row_total_with_discount\": 0,\n                \"tax_amount\": 0,\n                \"base_tax_amount\": 0,\n                \"tax_percent\": 0,\n                \"discount_amount\": 0,\n                \"base_discount_amount\": 0,\n                \"discount_percent\": 0,\n                \"price_incl_tax\": 20000,\n                \"base_price_incl_tax\": 20000,\n                \"row_total_incl_tax\": 20000,\n                \"base_row_total_incl_tax\": 20000,\n                \"options\": \"[]\",\n                \"weee_tax_applied_amount\": null,\n                \"weee_tax_applied\": null,\n                \"name\": \"Premium Wireless Earbuds\"\n            }\n        ],\n        \"total_segments\": [\n            {\n                \"code\": \"subtotal\",\n                \"title\": \"Subtotal\",\n                \"value\": 20000\n            },\n            {\n                \"code\": \"shipping\",\n                \"title\": \"Shipping & Handling (Flat Rate - Fixed)\",\n                \"value\": 5\n            },\n            {\n                \"code\": \"tax\",\n                \"title\": \"Tax\",\n                \"value\": 0\n            },\n            {\n                \"code\": \"grand_total\",\n                \"title\": \"Grand Total\",\n                \"value\": 21405,\n                \"area\": \"footer\"\n            },\n            {\n                \"code\": \"handling_fee\",\n                \"title\": \"Handling Fee\",\n                \"value\": 1400\n            }\n        ]\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "OrderInfo",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true,
+        "disabledSystemHeaders": {}
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{customer_token}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/rest/V1/carts/mine/payment-information",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "rest",
+            "V1",
+            "carts",
+            "mine",
+            "payment-information"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "OrderInfo",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{customer_token}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/rest/V1/orders/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "rest",
+                "V1",
+                "orders",
+                "1"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Wed, 20 May 2026 09:43:58 GMT"
+            },
+            {
+              "key": "Server",
+              "value": "Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.1.25"
+            },
+            {
+              "key": "Vary",
+              "value": "Authorization"
+            },
+            {
+              "key": "X-Powered-By",
+              "value": "PHP/8.1.25"
+            },
+            {
+              "key": "Expires",
+              "value": "Thu, 19 Nov 1981 08:52:00 GMT"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-store"
+            },
+            {
+              "key": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "key": "Set-Cookie",
+              "value": "PHPSESSID=8j0nof98huv16dccheivr6dtra; expires=Wed, 20-May-2026 10:44:07 GMT; Max-Age=3600; path=/; domain=dcom.local; SameSite=Lax"
+            },
+            {
+              "key": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "key": "X-UA-Compatible",
+              "value": "IE=edge"
+            },
+            {
+              "key": "Content-Length",
+              "value": "5258"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5, max=100"
+            },
+            {
+              "key": "Connection",
+              "value": "Keep-Alive"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"base_currency_code\": \"INR\",\n    \"base_discount_amount\": 0,\n    \"base_grand_total\": 40005,\n    \"base_discount_tax_compensation_amount\": 0,\n    \"base_shipping_amount\": 5,\n    \"base_shipping_discount_amount\": 0,\n    \"base_shipping_discount_tax_compensation_amnt\": 0,\n    \"base_shipping_incl_tax\": 5,\n    \"base_shipping_tax_amount\": 0,\n    \"base_subtotal\": 40000,\n    \"base_subtotal_incl_tax\": 40000,\n    \"base_tax_amount\": 0,\n    \"base_total_due\": 40005,\n    \"base_to_global_rate\": 1,\n    \"base_to_order_rate\": 1,\n    \"billing_address_id\": 2,\n    \"created_at\": \"2026-05-20 03:42:35\",\n    \"customer_email\": \"phalguni@mailinator.com\",\n    \"customer_firstname\": \"Phalguni\",\n    \"customer_group_id\": 1,\n    \"customer_id\": 1,\n    \"customer_is_guest\": 0,\n    \"customer_lastname\": \"B\",\n    \"customer_note_notify\": 1,\n    \"discount_amount\": 0,\n    \"entity_id\": 1,\n    \"global_currency_code\": \"INR\",\n    \"grand_total\": 40005,\n    \"discount_tax_compensation_amount\": 0,\n    \"increment_id\": \"000000001\",\n    \"is_virtual\": 0,\n    \"order_currency_code\": \"INR\",\n    \"protect_code\": \"e269cd51bd60dc28fbc90c8a93062e13\",\n    \"quote_id\": 1,\n    \"remote_ip\": \"127.0.0.1\",\n    \"shipping_amount\": 5,\n    \"shipping_description\": \"Flat Rate - Fixed\",\n    \"shipping_discount_amount\": 0,\n    \"shipping_discount_tax_compensation_amount\": 0,\n    \"shipping_incl_tax\": 5,\n    \"shipping_tax_amount\": 0,\n    \"state\": \"new\",\n    \"status\": \"pending\",\n    \"store_currency_code\": \"INR\",\n    \"store_id\": 1,\n    \"store_name\": \"Main Website\\r\\nMain Website Store\\r\\nDefault Store View\",\n    \"store_to_base_rate\": 0,\n    \"store_to_order_rate\": 0,\n    \"subtotal\": 40000,\n    \"subtotal_incl_tax\": 40000,\n    \"tax_amount\": 0,\n    \"total_due\": 40005,\n    \"total_item_count\": 1,\n    \"total_qty_ordered\": 1,\n    \"updated_at\": \"2026-05-20 03:42:45\",\n    \"weight\": 15,\n    \"items\": [\n        {\n            \"amount_refunded\": 0,\n            \"base_amount_refunded\": 0,\n            \"base_discount_amount\": 0,\n            \"base_discount_invoiced\": 0,\n            \"base_discount_tax_compensation_amount\": 0,\n            \"base_original_price\": 40000,\n            \"base_price\": 40000,\n            \"base_price_incl_tax\": 40000,\n            \"base_row_invoiced\": 0,\n            \"base_row_total\": 40000,\n            \"base_row_total_incl_tax\": 40000,\n            \"base_tax_amount\": 0,\n            \"base_tax_invoiced\": 0,\n            \"created_at\": \"2026-05-20 03:42:36\",\n            \"discount_amount\": 0,\n            \"discount_invoiced\": 0,\n            \"discount_percent\": 0,\n            \"free_shipping\": 0,\n            \"discount_tax_compensation_amount\": 0,\n            \"is_qty_decimal\": 0,\n            \"is_virtual\": 0,\n            \"item_id\": 1,\n            \"name\": \"Active Noise-Cancelling Headphones\",\n            \"no_discount\": 0,\n            \"order_id\": 1,\n            \"original_price\": 40000,\n            \"price\": 40000,\n            \"price_incl_tax\": 40000,\n            \"product_id\": 2,\n            \"product_type\": \"simple\",\n            \"qty_canceled\": 0,\n            \"qty_invoiced\": 0,\n            \"qty_ordered\": 1,\n            \"qty_refunded\": 0,\n            \"qty_shipped\": 0,\n            \"quote_item_id\": 1,\n            \"row_invoiced\": 0,\n            \"row_total\": 40000,\n            \"row_total_incl_tax\": 40000,\n            \"row_weight\": 15,\n            \"sku\": \"Active Noise-Cancelling Headphones\",\n            \"store_id\": 1,\n            \"tax_amount\": 0,\n            \"tax_invoiced\": 0,\n            \"tax_percent\": 0,\n            \"updated_at\": \"2026-05-20 03:42:36\",\n            \"weight\": 15,\n            \"extension_attributes\": {\n                \"itemized_taxes\": []\n            }\n        }\n    ],\n    \"billing_address\": {\n        \"address_type\": \"billing\",\n        \"city\": \"Kolkata\",\n        \"country_id\": \"IN\",\n        \"customer_address_id\": 1,\n        \"email\": \"phalguni@mailinator.com\",\n        \"entity_id\": 2,\n        \"firstname\": \"Phalguni\",\n        \"lastname\": \"B\",\n        \"parent_id\": 1,\n        \"postcode\": \"700028\",\n        \"region\": \"West Bengal\",\n        \"region_code\": \"WB\",\n        \"region_id\": 604,\n        \"street\": [\n            \"RBC Road\"\n        ],\n        \"telephone\": \"8902498724\"\n    },\n    \"payment\": {\n        \"account_status\": null,\n        \"additional_information\": [\n            \"Check / Money order\"\n        ],\n        \"amount_ordered\": 40005,\n        \"base_amount_ordered\": 40005,\n        \"base_shipping_amount\": 5,\n        \"cc_exp_year\": \"0\",\n        \"cc_last4\": null,\n        \"cc_ss_start_month\": \"0\",\n        \"cc_ss_start_year\": \"0\",\n        \"entity_id\": 1,\n        \"method\": \"checkmo\",\n        \"parent_id\": 1,\n        \"shipping_amount\": 5\n    },\n    \"status_histories\": [],\n    \"extension_attributes\": {\n        \"shipping_assignments\": [\n            {\n                \"shipping\": {\n                    \"address\": {\n                        \"address_type\": \"shipping\",\n                        \"city\": \"Kolkata\",\n                        \"country_id\": \"IN\",\n                        \"customer_address_id\": 1,\n                        \"email\": \"phalguni@mailinator.com\",\n                        \"entity_id\": 1,\n                        \"firstname\": \"Phalguni\",\n                        \"lastname\": \"B\",\n                        \"parent_id\": 1,\n                        \"postcode\": \"700028\",\n                        \"region\": \"West Bengal\",\n                        \"region_code\": \"WB\",\n                        \"region_id\": 604,\n                        \"street\": [\n                            \"RBC Road\"\n                        ],\n                        \"telephone\": \"8902498724\"\n                    },\n                    \"method\": \"flatrate_flatrate\",\n                    \"total\": {\n                        \"base_shipping_amount\": 5,\n                        \"base_shipping_discount_amount\": 0,\n                        \"base_shipping_discount_tax_compensation_amnt\": 0,\n                        \"base_shipping_incl_tax\": 5,\n                        \"base_shipping_tax_amount\": 0,\n                        \"shipping_amount\": 5,\n                        \"shipping_discount_amount\": 0,\n                        \"shipping_discount_tax_compensation_amount\": 0,\n                        \"shipping_incl_tax\": 5,\n                        \"shipping_tax_amount\": 0\n                    }\n                },\n                \"items\": [\n                    {\n                        \"amount_refunded\": 0,\n                        \"base_amount_refunded\": 0,\n                        \"base_discount_amount\": 0,\n                        \"base_discount_invoiced\": 0,\n                        \"base_discount_tax_compensation_amount\": 0,\n                        \"base_original_price\": 40000,\n                        \"base_price\": 40000,\n                        \"base_price_incl_tax\": 40000,\n                        \"base_row_invoiced\": 0,\n                        \"base_row_total\": 40000,\n                        \"base_row_total_incl_tax\": 40000,\n                        \"base_tax_amount\": 0,\n                        \"base_tax_invoiced\": 0,\n                        \"created_at\": \"2026-05-20 03:42:36\",\n                        \"discount_amount\": 0,\n                        \"discount_invoiced\": 0,\n                        \"discount_percent\": 0,\n                        \"free_shipping\": 0,\n                        \"discount_tax_compensation_amount\": 0,\n                        \"is_qty_decimal\": 0,\n                        \"is_virtual\": 0,\n                        \"item_id\": 1,\n                        \"name\": \"Active Noise-Cancelling Headphones\",\n                        \"no_discount\": 0,\n                        \"order_id\": 1,\n                        \"original_price\": 40000,\n                        \"price\": 40000,\n                        \"price_incl_tax\": 40000,\n                        \"product_id\": 2,\n                        \"product_type\": \"simple\",\n                        \"qty_canceled\": 0,\n                        \"qty_invoiced\": 0,\n                        \"qty_ordered\": 1,\n                        \"qty_refunded\": 0,\n                        \"qty_shipped\": 0,\n                        \"quote_item_id\": 1,\n                        \"row_invoiced\": 0,\n                        \"row_total\": 40000,\n                        \"row_total_incl_tax\": 40000,\n                        \"row_weight\": 15,\n                        \"sku\": \"Active Noise-Cancelling Headphones\",\n                        \"store_id\": 1,\n                        \"tax_amount\": 0,\n                        \"tax_invoiced\": 0,\n                        \"tax_percent\": 0,\n                        \"updated_at\": \"2026-05-20 03:42:36\",\n                        \"weight\": 15,\n                        \"extension_attributes\": {\n                            \"itemized_taxes\": []\n                        }\n                    }\n                ]\n            }\n        ],\n        \"payment_additional_info\": [\n            {\n                \"key\": \"method_title\",\n                \"value\": \"Check / Money order\"\n            }\n        ],\n        \"applied_taxes\": [],\n        \"item_applied_taxes\": [],\n        \"converting_from_quote\": false,\n        \"taxes\": [],\n        \"additional_itemized_taxes\": []\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "customer_token",
+      "value": ""
+    },
+    {
+      "key": "base_url",
+      "value": ""
+    }
+  ]
+}
